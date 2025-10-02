@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *)); 
+
+@theme {
+  --font-primary: "Josefin Sans";
+  
+  /* Black & Pink-Purple Theme */
+  --color-primary: #EC4899;        /* Pink-purple for accents & highlights */
+  --color-dark: #000000;           /* Pure black for navbar & cards */
+  --color-darker: #1F2937;         /* Dark gray for hover states */
+  --color-lighter: #F472B6;        /* Lighter pink for hover effects */
+  --color-light: #FDF2F8;          /* Very light pink for subtle backgrounds */
+  
+  /* Backgrounds */
+  --color-white: #FFFFFF;          /* Pure white - main background */
+  --color-normalbg: #FFFFFF;       /* White background for pages */
+  --color-darkbg: #000000;         /* Black for navbar & card backgrounds */
+  
+  /* Text Colors */
+  --color-text-dark: #000000;      /* Black text on white backgrounds */
+  --color-text-light: #FFFFFF;     /* White text on black backgrounds */
+  --color-text-muted: #6B7280;     /* Gray for secondary text */
+  --color-text-pink: #EC4899;      /* Pink-purple for emphasized text */
+  
+  /* UI Elements */
+  --color-border: #EC4899;         /* Pink-purple borders */
+  --color-hover: #F472B6;          /* Lighter pink for hover */
+  --color-card-bg: #000000;        /* Black for card backgrounds */
+  --color-button-primary: #EC4899; /* Pink-purple buttons */
+  --color-button-hover: #BE185D;   /* Darker pink for button hover */
+}
